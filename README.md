@@ -91,6 +91,7 @@ New to A2A? Here's a suggested path:
 * [pcingola/a2a_min](https://github.com/pcingola/a2a_min) 🐍 - A minimalistic Python SDK for A2A communication, with a client for communicating with A2A-compatible agents, a server for implementing A2A-compatible agents, streaming response support, push notification support, and task management
 * [Aira](https://github.com/IhateCreatingUserNames2/Aira) - An A2A network implementation for hosting, registering, discovering, and interacting with agents
 * [Cognisphere](https://github.com/IhateCreatingUserNames2/Cognisphere) - An AI agent development framework built on Google's ADK, facilitating agent creation for A2A networks
+* [IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp) ☁️ - Production A2A discovery card (`https://imbawallet.com/.well-known/agent.json`), OpenAPI 3.0.3, and Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` & `/mcp/spend`) for Ed25519 prepaid virtual cards, 150+ country eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints
 
 ## Articles
 
